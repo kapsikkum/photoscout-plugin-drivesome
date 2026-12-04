@@ -1,0 +1,15 @@
+{
+  "id": "events.24thframe.drivesome",
+  "name": "Drivesome Events",
+  "version": "1.0.0",
+  "description": "Car meets, shows, cruises and track days from Drivesome's public Australian event calendar.",
+  "author": "24th Frame",
+  "homepage": "https://drivesome.com/events",
+  "category": "events",
+  "photoscout": "^1.3",
+  "server": "server.js",
+  "permissions": [
+    { "kind": "events", "detail": "Drivesome event source and event-page importer" },
+    { "kind": "network", "detail": "drivesome.com" }
+  ]
+}
